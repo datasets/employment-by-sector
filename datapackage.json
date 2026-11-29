@@ -1,7 +1,7 @@
 {
   "name": "employment-by-sector",
   "title": "Employment by economic activity (agriculture, industry, services and ISIC sections) by country, sex and year, 1991-2025 (ILO modelled estimates)",
-  "description": "Employed persons in thousands and as a share of total employment, by broad sector (agriculture, industry, services) and sex, and by 14 ISIC Rev.4 section groups (both sexes), for 189 countries and territories and 87 ILO regional, income-group and other aggregates, 1991-2025. Source: International Labour Organization, ILO Modelled Estimates (ILOEST), Nov. 2025 edition, indicator EMP_2EMP_SEX_ECO_NB_A from ILOSTAT. These are modelled estimates: ILO fills gaps in national data with statistical models so that every country has a comparable series; imputed values are uncertain and not suited to country rankings. ILO revises the whole series each edition; this dataset is refreshed to each new edition.",
+  "description": "Employed persons in thousands and as a share of total employment, by broad sector (agriculture, industry, services) and sex, and by 14 ISIC Rev.4 section groups (both sexes), for 189 countries and territories and 87 ILO regional, income-group and other aggregates, 1991-2025. Source: International Labour Organization, ILO Modelled Estimates (ILOEST), Nov. 2025 edition, indicator EMP_2EMP_SEX_ECO_NB_A from ILOSTAT. These are modelled estimates: ILO fills gaps in national data with statistical models to improve comparability, although some recent country-years remain absent; imputed values are uncertain and not suited to country rankings. ILO revises the whole series each edition; this dataset is refreshed to each new edition.",
   "status": "monitored",
   "version": "2025.11.0",
   "licenses": [
@@ -123,7 +123,7 @@
           {
             "name": "provisional",
             "type": "boolean",
-            "description": "true for years after the last year in which any value in this edition carries ILO's A (adjusted) flag (2025 in the Nov. 2025 edition): those years have no adjusted national input anywhere and rest on the model alone. Use the latest false year for 'latest actual' comparisons."
+            "description": "Publisher-derived flag: true for 2025 because it follows the last year containing any ILO A (Adjusted) observation in the archived source (2024). This is our inference, not an ILO provisional designation. A blank observation status does not establish whether a value is observed, imputed or forecast; false does not mean actual. All years belong to the ILO modelled estimates series."
           }
         ],
         "primaryKey": [
@@ -237,7 +237,7 @@
           {
             "name": "provisional",
             "type": "boolean",
-            "description": "true for years after the last year in which any value in this edition carries ILO's A (adjusted) flag (2025 in the Nov. 2025 edition): those years have no adjusted national input anywhere and rest on the model alone. Use the latest false year for 'latest actual' comparisons."
+            "description": "Publisher-derived flag: true for 2025 because it follows the last year containing any ILO A (Adjusted) observation in the archived source (2024). This is our inference, not an ILO provisional designation. A blank observation status does not establish whether a value is observed, imputed or forecast; false does not mean actual. All years belong to the ILO modelled estimates series."
           }
         ],
         "primaryKey": [
@@ -251,7 +251,7 @@
   "views": [
     {
       "name": "world-employment-by-sector-chart",
-      "title": "Share of world employment by broad sector, 1991-2025 (ILO modelled estimates, Nov. 2025; 2025 provisional)",
+      "title": "Share of world employment by broad sector, 1991-2025 (ILO modelled estimates, Nov. 2025; 2025 provisional by publisher inference)",
       "resources": [
         "employment-by-sector-and-sex"
       ],
