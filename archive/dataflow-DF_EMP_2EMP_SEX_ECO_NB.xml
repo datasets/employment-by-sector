@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--NSI Web Service v8.19.6.0-->
+<message:Structure xmlns:message="http://www.sdmx.org/resources/sdmxml/schemas/v2_1/message" xmlns:structure="http://www.sdmx.org/resources/sdmxml/schemas/v2_1/structure" xmlns:common="http://www.sdmx.org/resources/sdmxml/schemas/v2_1/common">
+  <message:Header>
+    <message:ID>IDREF16</message:ID>
+    <message:Test>false</message:Test>
+    <message:Prepared>2026-11-29T11:04:48.9259068+01:00</message:Prepared>
+    <message:Sender id="Unknown" />
+    <message:Receiver id="Unknown" />
+  </message:Header>
+  <message:Structures>
+    <structure:Dataflows>
+      <structure:Dataflow id="DF_EMP_2EMP_SEX_ECO_NB" agencyID="ILO" version="1.0" isExternalReference="false" isFinal="true">
+        <common:Annotations>
+          <common:Annotation>
+            <common:AnnotationTitle>04/03/2026 07:40:00</common:AnnotationTitle>
+            <common:AnnotationType>LAST_UPDATE</common:AnnotationType>
+          </common:Annotation>
+          <common:Annotation>
+            <common:AnnotationTitle>ECO</common:AnnotationTitle>
+            <common:AnnotationType>LAYOUT_COLUMN</common:AnnotationType>
+          </common:Annotation>
+          <common:Annotation>
+            <common:AnnotationTitle>REF_AREA,SEX,TIME_PERIOD</common:AnnotationTitle>
+            <common:AnnotationType>LAYOUT_ROW</common:AnnotationType>
+          </common:Annotation>
+          <common:Annotation>
+            <common:AnnotationTitle>FREQ=A,endPeriod=2025-12-31,ECO=ECO_SECTOR_TOTAL+ECO_SECTOR_AGR+ECO_SECTOR_NAG+ECO_SECTOR_IND+ECO_SECTOR_SER+ECO_SECTOR_X,SEX=SEX_T,LASTNOBSERVATIONS=1</common:AnnotationTitle>
+            <common:AnnotationType>DEFAULT</common:AnnotationType>
+          </common:Annotation>
+          <common:Annotation>
+            <common:AnnotationTitle>640000</common:AnnotationTitle>
+            <common:AnnotationType>ORDER</common:AnnotationType>
+          </common:Annotation>
+          <common:Annotation>
+            <common:AnnotationTitle>360000</common:AnnotationTitle>
+            <common:AnnotationType>SEARCH_WEIGHT</common:AnnotationType>
+          </common:Annotation>
+        </common:Annotations>
+        <common:Name xml:lang="en">Employment by sex and economic activity -- ILO modelled estimates, Nov. 2025</common:Name>
+        <common:Name xml:lang="es">Ocupación según sexo y actividad económica -- Estimaciones modeladas de la OIT, Nov. 2025</common:Name>
+        <common:Name xml:lang="fr">Emploi par sexe et activité économique -- Estimations modélisées du BIT, Nov. 2025</common:Name>
+        <common:Description xml:lang="en">&lt;strong&gt;Imputed observations are not based on national data, are subject to high uncertainty and should not be used for country comparisons or rankings. &lt;/strong&gt;This series is based on the 13th ICLS definitions. The employed comprise all persons of working age who, during a specified brief period, were in one of the following categories: a) paid employment (whether at work or with a job but not at work); or b) self-employment (whether at work or with an enterprise but not at work). Data disaggregated by economic activity are provided according to the latest version of the International Standard Industrial Classification of All Economic Activities (ISIC) available for that year. Data may have been regrouped from national classifications, which may not be strictly compatible with ISIC. For more information, refer to the &lt;a href="https://ilostat.ilo.org/databases/iloest/description/"&gt;ILO Modelled Estimates (ILOEST) database description&lt;/a&gt;.</common:Description>
+        <common:Description xml:lang="es">&lt;strong&gt;Las observaciones imputadas no se basan en datos nacionales, están sujetas a una gran incertidumbre y no deben utilizarse para comparaciones o clasificaciones de países. &lt;/strong&gt;Esta serie se basa en las definiciones de la 13.ª CIET. Las personas en la ocupación son todas aquellas personas en edad de trabajar que durante un breve período de referencia estuvieron en cualquiera de las siguientes categorías: a) empleo asalariado (ya sea trabajando o con empleo pero sin trabajar); o b) empleo independiente (ya sea trabajando o con una empresa pero sin trabajar). Los temas desagregados por actividad económica se presentan utilizando la versión más reciente disponible de la Clasificación Industrial Internacional Uniforme de todas las actividades económicas (CIIU). Puede que los datos hayan sido reclasificados a partir de clasificaciones nacionales, que pueden no ser estrictamente comparable con la CIIU. Para obtener más información, consulte la &lt;a href="https://ilostat.ilo.org/es/databases/iloest/description/"&gt;descripción de la base de datos Estimaciones de la OIT (ILOEST)&lt;/a&gt;.</common:Description>
+        <common:Description xml:lang="fr">&lt;strong&gt;Les observations imputées ne sont pas basées sur des données nationales, sont soumises à une grande incertitude et ne doivent pas être utilisées pour des comparaisons ou des classements de pays. &lt;/strong&gt;Cette série est basée sur les définitions de la 13e CIST. Les personnes pourvues d'un emploi sont toutes les personnes en âge de travailler qui, durant une brève période de référence spécifiée, se trouvaient dans une des catégories suivantes: a) emploi salarié (soit au travail ou ayant un emploi mais pas au travail), b) emploi non salarié (soit au travail ou ayant une entreprise mais pas au travail). Les données ventilées par activité économique sont présentées conformément à la version plus récente de la Classification internationale type des industries (CITI) disponible. Les données peuvent avoir été reclassées à partir de classifications nationales, qui peuvent ne pas être strictement comparables à la CITI. Pour plus d'informations, reportez-vous à la &lt;a href="https://ilostat.ilo.org/fr/databases/iloest/description/"&gt;description de la base de données Estimations modélisées de l'OIT (ILOEST)&lt;/a&gt;.</common:Description>
+        <structure:Structure>
+          <Ref id="EMP_2EMP_SEX_ECO_NB" version="1.0" agencyID="ILO" package="datastructure" class="DataStructure" />
+        </structure:Structure>
+      </structure:Dataflow>
+    </structure:Dataflows>
+  </message:Structures>
+</message:Structure>

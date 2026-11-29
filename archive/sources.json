@@ -1,0 +1,50 @@
+{
+  "indicator": "EMP_2EMP_SEX_ECO_NB_A",
+  "edition": "Nov. 2025",
+  "ilostat_last_update": "04/03/2026 07:40:00",
+  "retrieved": "2026-11-29",
+  "files": [
+    {
+      "name": "EMP_2EMP_SEX_ECO_NB_A.csv.gz",
+      "url": "https://rplumber.ilo.org/data/indicator?id=EMP_2EMP_SEX_ECO_NB_A&format=.csv.gz",
+      "bytes": 5655266,
+      "sha256": "5f48aa7491314ddcf253f57450af0dd0f55c6c994d3afd742a604b2bac48334d"
+    },
+    {
+      "name": "toc-indicator.csv",
+      "url": "https://rplumber.ilo.org/metadata/toc/indicator/?lang=en&format=.csv",
+      "bytes": 712,
+      "sha256": "b8ca63869417d271d4ce9a09eccaca9b84887e0a2aa0dc35220d24bf67564bfe"
+    },
+    {
+      "name": "dic-ref_area.csv",
+      "url": "https://rplumber.ilo.org/metadata/dic/?var=ref_area&lang=en&format=.csv",
+      "bytes": 7827,
+      "sha256": "290a5c5879713826646803136bca8fdce9ae5fc4ddedc3956c8c2a9c3369dd8f"
+    },
+    {
+      "name": "dic-classif1.csv",
+      "url": "https://rplumber.ilo.org/metadata/dic/?var=classif1&lang=en&format=.csv",
+      "bytes": 86883,
+      "sha256": "96c35bce59b46dfa88df360b90df9e008fcc0c8ff09e5e05beb9d396860fe91d"
+    },
+    {
+      "name": "dic-obs_status.csv",
+      "url": "https://rplumber.ilo.org/metadata/dic/?var=obs_status&lang=en&format=.csv",
+      "bytes": 157,
+      "sha256": "4f78a0a382c92e52fca71e94ef8f544fafb8bb3f877d1fcc5cb0de838eb9424a"
+    },
+    {
+      "name": "dataflow-DF_EMP_2EMP_SEX_ECO_NB.xml",
+      "url": "https://sdmx.ilo.org/rest/dataflow/ILO/DF_EMP_2EMP_SEX_ECO_NB?detail=full",
+      "bytes": 6852,
+      "sha256": "14b2b807d4c4c85797c70fc7a5be93397326b15f5b5eacf2ce7ebbf551d3d9d6"
+    },
+    {
+      "name": "ilo-rights-and-permissions.html",
+      "url": "https://www.ilo.org/rights-and-permissions",
+      "bytes": 45666,
+      "sha256": "7ed67d5bb1a538ea431617322a574d35da79b55288a2445021602b72550a7de5"
+    }
+  ]
+}
