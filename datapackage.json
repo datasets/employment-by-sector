@@ -1,19 +1,19 @@
 {
   "name": "employment-by-sector",
-  "title": "Employment by economic activity (agriculture, industry, services and ISIC sections) by country, sex and year, 1991-2025 (ILO modelled estimates)",
-  "description": "Employed persons in thousands and as a share of total employment, by broad sector (agriculture, industry, services) and sex, and by 14 ISIC Rev.4 section groups (both sexes), for 189 countries and territories and 87 ILO regional, income-group and other aggregates, 1991-2025. Source: International Labour Organization, ILO Modelled Estimates (ILOEST), Nov. 2025 edition, indicator EMP_2EMP_SEX_ECO_NB_A from ILOSTAT. These are modelled estimates: ILO fills gaps in national data with statistical models to improve comparability, although some recent country-years remain absent; imputed values are uncertain and not suited to country rankings. ILO revises the whole series each edition; this dataset is refreshed to each new edition.",
+  "title": "Employment by economic activity (agriculture, industry, services and ISIC sections) by country, sex and year, 1991-2026 (ILO modelled estimates)",
+  "description": "Employed persons in thousands and as a share of total employment, by broad sector (agriculture, industry, services) and sex, and by 14 ISIC Rev.4 section groups (both sexes), for 182 countries and territories and 88 ILO regional, income-group and other aggregates, 1991-2026. Source: International Labour Organization, ILO Modelled Estimates (ILOEST), Nov. 2026 edition, indicator EMP_2EMP_SEX_ECO_NB_A from ILOSTAT. These are modelled estimates: ILO fills gaps in national data with statistical models to improve comparability, although some recent country-years remain absent; imputed values are uncertain and not suited to country rankings. ILO revises the whole series each edition; this dataset is refreshed to each new edition.",
   "status": "monitored",
-  "version": "2025.11.0",
+  "version": "2026.11.0",
   "licenses": [
     {
       "name": "CC-BY-4.0",
-      "title": "Creative Commons Attribution 4.0 International (CC BY 4.0). ILO Rights and permissions: \"As of 3 May 2023, databases and datasets together with the accompanying referential metadata are covered by the Creative Commons CC BY 4.0 licence.\" Attribution: International Labour Organization, ILO Modelled Estimates (ILOEST), Nov. 2025 edition, ILOSTAT.",
+      "title": "Creative Commons Attribution 4.0 International (CC BY 4.0). ILO Rights and permissions: \"As of 3 May 2023, databases and datasets together with the accompanying referential metadata are covered by the Creative Commons CC BY 4.0 licence.\" Attribution: International Labour Organization, ILO Modelled Estimates (ILOEST), Nov. 2026 edition, ILOSTAT.",
       "path": "https://creativecommons.org/licenses/by/4.0/"
     }
   ],
   "sources": [
     {
-      "title": "ILOSTAT bulk download: Employment by sex and economic activity -- ILO modelled estimates, Nov. 2025 (thousands), EMP_2EMP_SEX_ECO_NB_A (CSV)",
+      "title": "ILOSTAT bulk download: Employment by sex and economic activity -- ILO modelled estimates, Nov. 2026 (thousands), EMP_2EMP_SEX_ECO_NB_A (CSV)",
       "path": "https://rplumber.ilo.org/data/indicator?id=EMP_2EMP_SEX_ECO_NB_A&format=.csv.gz"
     },
     {
@@ -72,7 +72,7 @@
           {
             "name": "year",
             "type": "integer",
-            "description": "Reference year, 1991-2025."
+            "description": "Reference year, 1991-2026."
           },
           {
             "name": "sex",
@@ -123,7 +123,7 @@
           {
             "name": "provisional",
             "type": "boolean",
-            "description": "Publisher-derived flag: true for 2025 because it follows the last year containing any ILO A (Adjusted) observation in the archived source (2024). This is our inference, not an ILO provisional designation. A blank observation status does not establish whether a value is observed, imputed or forecast; false does not mean actual. All years belong to the ILO modelled estimates series."
+            "description": "Publisher-derived flag: true for 2026 because it follows the last year containing any ILO A (Adjusted) observation in the archived source (2025). This is our inference, not an ILO provisional designation. A blank observation status does not establish whether a value is observed, imputed or forecast; false does not mean actual. All years belong to the ILO modelled estimates series."
           }
         ],
         "primaryKey": [
@@ -171,7 +171,7 @@
           {
             "name": "year",
             "type": "integer",
-            "description": "Reference year, 1991-2025."
+            "description": "Reference year, 1991-2026."
           },
           {
             "name": "activity_code",
@@ -237,7 +237,7 @@
           {
             "name": "provisional",
             "type": "boolean",
-            "description": "Publisher-derived flag: true for 2025 because it follows the last year containing any ILO A (Adjusted) observation in the archived source (2024). This is our inference, not an ILO provisional designation. A blank observation status does not establish whether a value is observed, imputed or forecast; false does not mean actual. All years belong to the ILO modelled estimates series."
+            "description": "Publisher-derived flag: true for 2026 because it follows the last year containing any ILO A (Adjusted) observation in the archived source (2025). This is our inference, not an ILO provisional designation. A blank observation status does not establish whether a value is observed, imputed or forecast; false does not mean actual. All years belong to the ILO modelled estimates series."
           }
         ],
         "primaryKey": [
@@ -251,7 +251,7 @@
   "views": [
     {
       "name": "world-employment-by-sector-chart",
-      "title": "Share of world employment by broad sector, 1991-2025 (ILO modelled estimates, Nov. 2025; 2025 provisional by publisher inference)",
+      "title": "Share of world employment by broad sector, 1991-2026 (ILO modelled estimates, Nov. 2026; 2026 provisional by publisher inference)",
       "resources": [
         "employment-by-sector-and-sex"
       ],

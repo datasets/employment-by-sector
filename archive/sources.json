@@ -1,20 +1,20 @@
 {
   "indicator": "EMP_2EMP_SEX_ECO_NB_A",
-  "edition": "Nov. 2025",
-  "ilostat_last_update": "04/03/2026 07:40:00",
-  "retrieved": "2026-11-29",
+  "edition": "Nov. 2026",
+  "ilostat_last_update": "04/12/2026 22:24:10",
+  "retrieved": "2026-12-06",
   "files": [
     {
       "name": "EMP_2EMP_SEX_ECO_NB_A.csv.gz",
       "url": "https://rplumber.ilo.org/data/indicator?id=EMP_2EMP_SEX_ECO_NB_A&format=.csv.gz",
-      "bytes": 5655266,
-      "sha256": "5f48aa7491314ddcf253f57450af0dd0f55c6c994d3afd742a604b2bac48334d"
+      "bytes": 7075281,
+      "sha256": "13a5251b35e3cac6abfcfea7ddf42464a3585e9c0f788be55dff8c486edce98e"
     },
     {
       "name": "toc-indicator.csv",
       "url": "https://rplumber.ilo.org/metadata/toc/indicator/?lang=en&format=.csv",
-      "bytes": 712,
-      "sha256": "b8ca63869417d271d4ce9a09eccaca9b84887e0a2aa0dc35220d24bf67564bfe"
+      "bytes": 1687,
+      "sha256": "d1b6211a46dbd4e15459aee4bed083496f2e23c9fe4e90de555dffd065959aa6"
     },
     {
       "name": "dic-ref_area.csv",
@@ -25,8 +25,8 @@
     {
       "name": "dic-classif1.csv",
       "url": "https://rplumber.ilo.org/metadata/dic/?var=classif1&lang=en&format=.csv",
-      "bytes": 86883,
-      "sha256": "96c35bce59b46dfa88df360b90df9e008fcc0c8ff09e5e05beb9d396860fe91d"
+      "bytes": 86544,
+      "sha256": "3be7f75d396421872b4408415cdaa56fa2af71f8bf6bf5badef250878b8abee1"
     },
     {
       "name": "dic-obs_status.csv",
@@ -38,13 +38,13 @@
       "name": "dataflow-DF_EMP_2EMP_SEX_ECO_NB.xml",
       "url": "https://sdmx.ilo.org/rest/dataflow/ILO/DF_EMP_2EMP_SEX_ECO_NB?detail=full",
       "bytes": 6852,
-      "sha256": "14b2b807d4c4c85797c70fc7a5be93397326b15f5b5eacf2ce7ebbf551d3d9d6"
+      "sha256": "3f7691c44841a165c3df38bd957fa08ac9ba0030309a5ff1a47243ee3204c174"
     },
     {
       "name": "ilo-rights-and-permissions.html",
       "url": "https://www.ilo.org/rights-and-permissions",
       "bytes": 45666,
-      "sha256": "7ed67d5bb1a538ea431617322a574d35da79b55288a2445021602b72550a7de5"
+      "sha256": "09083979dbd43f87dd7cb5ca704474a40eb52c924075fae0807c50ae533f4736"
     }
   ]
 }

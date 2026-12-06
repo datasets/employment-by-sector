@@ -79,6 +79,20 @@ for (const r of raw) {
   v.set(k, { x, s: r.obs_status });
   areas.add(r.ref_area); years.add(+r.time); present.add(`${r.ref_area}|${r.time}`);
 }
+// From the Nov. 2026 edition ILOEST publishes all 21 ISIC Rev.4 sections (A to U); earlier editions
+// published D+E, H+J, L+M+N and R+S+T+U as single groups. We keep the 14 groups and add the sections up,
+// rounded to the 0.001 thousand ILO uses. A group counts as adjusted (status A) only when every section is.
+for (const parts of ["DE", "HJ", "LMN", "RSTU"]) {
+  for (const k of [...v.keys()]) {
+    const [a, s, y, c] = k.split("|");
+    if (c !== `ECO_ISIC4_${parts[0]}`) continue;
+    const gk = `${a}|${s}|${y}|ECO_ISIC4_${parts}`;
+    if (v.has(gk)) continue; // ILO still publishes the group itself
+    const ps = [...parts].map((p) => v.get(`${a}|${s}|${y}|ECO_ISIC4_${p}`));
+    if (ps.some((o) => !o)) { fail.push(`missing section of ${parts} ${a} ${s} ${y}`); continue; }
+    v.set(gk, { x: Math.round(ps.reduce((t, o) => t + o.x, 0) * 1000) / 1000, s: ps.every((o) => o.s === "A") ? "A" : "" });
+  }
+}
 const yearList = [...years].sort((a, b) => a - b);
 // Final years with no ILO-adjusted national observation anywhere: rest on the model alone. Flag them provisional.
 const lastAdjusted = Math.max(...raw.filter((r) => r.obs_status === "A").map((r) => +r.time));
