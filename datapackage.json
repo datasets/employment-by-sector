@@ -1,7 +1,7 @@
 {
   "name": "employment-by-sector",
-  "title": "Employment by economic activity (agriculture, industry, services and ISIC sections) by country, sex and year, 1991-2026 (ILO modelled estimates)",
-  "description": "Employed persons in thousands and as a share of total employment, by broad sector (agriculture, industry, services) and sex, and by 14 ISIC Rev.4 section groups (both sexes), for 182 countries and territories and 88 ILO regional, income-group and other aggregates, 1991-2026. Source: International Labour Organization, ILO Modelled Estimates (ILOEST), Nov. 2026 edition, indicator EMP_2EMP_SEX_ECO_NB_A from ILOSTAT. These are modelled estimates: ILO fills gaps in national data with statistical models to improve comparability, although some recent country-years remain absent; imputed values are uncertain and not suited to country rankings. ILO revises the whole series each edition; this dataset is refreshed to each new edition.",
+  "title": "Employment by Sector and Sex, 1991–2026 (ILO)",
+  "description": "Employment by broad sector and sex, plus detailed industry groups, in thousands and shares of total employment. ILO modelled estimates, November 2026 edition, for 1991–2026; coverage varies. Do not mix editions or use uncertain imputed values for country rankings.",
   "status": "monitored",
   "version": "2026.11.0",
   "licenses": [

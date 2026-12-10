@@ -1,3 +1,7 @@
+Employment by broad sector and sex, plus detailed industry groups, in thousands and shares of total employment. ILO modelled estimates, November 2026 edition, for 1991–2026; coverage varies. Do not mix editions or use uncertain imputed values for country rankings.
+
+## Coverage and sources
+
 How many people work in agriculture, industry and services across 182 countries and territories, 1991 to 2026, from the International Labour Organization's modelled estimates (ILOEST, November 2026 edition) on ILOSTAT. Employment is given in thousands and as a share of total employment, by broad sector and sex, and by 14 groups of ISIC Rev.4 sections (manufacturing, construction, trade, education, health and so on) for both sexes together. It covers 182 countries and territories, the world, ILO regions and subregions, income groups and other groupings such as the EU and G20. In 2025 the world had 3.61 billion employed people: 50.9% in services, 25.8% in agriculture and 23.3% in industry.
 
 **Modelled estimates, one edition at a time.** ILO uses statistical models to fill gaps in national survey data and improve comparability; some recent country-years remain absent, as listed below. ILO's own caveat: "Imputed observations are not based on national data, are subject to high uncertainty and should not be used for country comparisons or rankings." ILO revises the whole series in each edition, so do not mix these values with other editions or with national statistics.
