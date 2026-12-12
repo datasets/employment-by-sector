@@ -1,4 +1,4 @@
-Employment by broad sector and sex, plus detailed industry groups, in thousands and shares of total employment. ILO modelled estimates, November 2026 edition, for 1991–2026; coverage varies. Do not mix editions or use uncertain imputed values for country rankings.
+Half the world's workers now work in services, up from about a third in 1991, while farming's share has fallen from 43% to 26%. Employment by sector and sex for 182 countries and the world, 1991 to 2026, from the International Labour Organization's modelled estimates.
 
 ## Coverage and sources
 

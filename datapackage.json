@@ -1,7 +1,7 @@
 {
   "name": "employment-by-sector",
-  "title": "Employment by Sector and Sex, 1991–2026 (ILO)",
-  "description": "Employment by broad sector and sex, plus detailed industry groups, in thousands and shares of total employment. ILO modelled estimates, November 2026 edition, for 1991–2026; coverage varies. Do not mix editions or use uncertain imputed values for country rankings.",
+  "title": "Employment by Sector and Sex, by Country",
+  "description": "Half the world's workers now work in services, up from about a third in 1991, while farming's share has fallen from 43% to 26%. Employment by sector and sex for 182 countries and the world, 1991 to 2026, from the International Labour Organization's modelled estimates.",
   "status": "monitored",
   "version": "2026.11.0",
   "licenses": [
@@ -251,7 +251,7 @@
   "views": [
     {
       "name": "world-employment-by-sector-chart",
-      "title": "Share of world employment by broad sector, 1991-2026 (ILO modelled estimates, Nov. 2026; 2026 provisional by publisher inference)",
+      "title": "Half the world's workers are now in services, up from about a third in 1991",
       "resources": [
         "employment-by-sector-and-sex"
       ],
@@ -262,44 +262,131 @@
         "transform": [
           {
             "filter": "datum.area_code === 'X01' && datum.sex === 'total' && datum.sector !== 'total'"
+          },
+          {
+            "calculate": "upper(substring(datum.sector,0,1)) + substring(datum.sector,1)",
+            "as": "Sector"
           }
         ],
-        "mark": {
-          "type": "line",
-          "point": false
-        },
-        "encoding": {
-          "x": {
-            "field": "year",
-            "type": "quantitative",
-            "title": "Year",
-            "axis": {
-              "format": "d"
-            }
-          },
-          "y": {
-            "field": "share_of_total_pct",
-            "type": "quantitative",
-            "title": "% of world employment",
-            "scale": {
-              "domain": [
-                0,
-                60
+        "layer": [
+          {
+            "mark": {
+              "type": "line",
+              "strokeWidth": 2
+            },
+            "encoding": {
+              "x": {
+                "field": "year",
+                "type": "quantitative",
+                "axis": {
+                  "title": null,
+                  "format": "d",
+                  "tickCount": 8
+                },
+                "scale": {
+                  "domain": [
+                    1991,
+                    2026
+                  ],
+                  "nice": false
+                }
+              },
+              "y": {
+                "field": "share_of_total_pct",
+                "type": "quantitative",
+                "axis": {
+                  "title": "Share of world employment (%)"
+                },
+                "scale": {
+                  "domain": [
+                    0,
+                    60
+                  ]
+                }
+              },
+              "color": {
+                "field": "Sector",
+                "type": "nominal",
+                "scale": {
+                  "domain": [
+                    "Services",
+                    "Agriculture",
+                    "Industry"
+                  ],
+                  "range": [
+                    "#111827",
+                    "#8b929d",
+                    "#c4c8ce"
+                  ]
+                },
+                "legend": null
+              },
+              "tooltip": [
+                {
+                  "field": "year",
+                  "type": "quantitative",
+                  "format": "d",
+                  "title": "Year"
+                },
+                {
+                  "field": "Sector",
+                  "type": "nominal"
+                },
+                {
+                  "field": "share_of_total_pct",
+                  "type": "quantitative",
+                  "format": ".1f",
+                  "title": "Share of world employment (%)"
+                }
               ]
             }
           },
-          "color": {
-            "field": "sector",
-            "type": "nominal",
-            "title": "Sector",
-            "sort": [
-              "services",
-              "agriculture",
-              "industry"
-            ]
+          {
+            "transform": [
+              {
+                "filter": "datum.year == 2010"
+              }
+            ],
+            "mark": {
+              "type": "text",
+              "dy": -10,
+              "fontSize": 12
+            },
+            "encoding": {
+              "x": {
+                "field": "year",
+                "type": "quantitative"
+              },
+              "y": {
+                "field": "share_of_total_pct",
+                "type": "quantitative"
+              },
+              "text": {
+                "field": "Sector",
+                "type": "nominal"
+              },
+              "color": {
+                "field": "Sector",
+                "type": "nominal",
+                "scale": {
+                  "domain": [
+                    "Services",
+                    "Agriculture",
+                    "Industry"
+                  ],
+                  "range": [
+                    "#111827",
+                    "#6b7280",
+                    "#6b7280"
+                  ]
+                },
+                "legend": null
+              }
+            }
           }
-        }
-      }
+        ]
+      },
+      "description": "Share of the world's employed people working in services, agriculture and industry. ILO modelled estimates; 2026 is provisional."
     }
   ]
 }
