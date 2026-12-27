@@ -1,4 +1,4 @@
-Half the world's workers now work in services, up from about a third in 1991, while farming's share has fallen from 43% to 26%. Employment by sector and sex for 182 countries and the world, 1991 to 2026, from the International Labour Organization's modelled estimates.
+China has 225 million fewer farm workers than in 1991, while India has 67 million more. Half the world's workers are now in services, up from about a third. Employment by sector and sex for 182 countries and the world, 1991 to 2026, from the International Labour Organization's modelled estimates.
 
 ## Coverage and sources
 
